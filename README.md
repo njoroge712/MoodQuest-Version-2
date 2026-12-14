@@ -1,4 +1,4 @@
-# MoodQuest2.0
+# MoodQuest Version-2
 A gamified mental wellness platform that turns emotional growth into an adventure. MoodQuest helps teens build emotional resilience through storytelling, CBT-inspired quests, mood tracking, and playful micro‑activities.
 
 ## About the Project
