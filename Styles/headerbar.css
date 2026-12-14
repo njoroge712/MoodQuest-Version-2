@@ -1,11 +1,12 @@
 nav{
   background-color: #02a13d;
-  height: 30px;
+  height: auto;
+  min-height: 30px;
   display: flex;
   border-radius: 50px;
   border: solid rgb(43, 43, 43) 2px;
   justify-content: space-between;
-  padding: 8px 20px;
+  padding: clamp(6px, 0.8vw, 10px) clamp(12px, 2vw, 30px);
   align-items: center;
   position: fixed;
   top: 5px;
@@ -150,7 +151,7 @@ nav ul {
   color: white;
 }
 
-/* 
+
 .menu {
   display: none;
   flex-direction: column;
@@ -165,4 +166,4 @@ nav ul {
   display: block;
   border-radius: 2px;
 }
-  */
+  
